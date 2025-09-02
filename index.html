@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO -->
+    <meta name="description"
+        content="Página informativa sobre la película Oppenheimer dirigida por Christopher Nolan. Conoce la sinopsis, elenco, reseña y más.">
+    <meta name="keywords"
+        content="Oppenheimer, Christopher Nolan, Cillian Murphy, película, cine, drama histórico, bomba atómica, reparto, reseña, trailer, nominaciones">
+    <meta name="author" content="Kevin Perdomo">
+
+    <!-- Open Graph para compartir en redes sociales -->
+    <meta property="og:title" content="Oppenheimer - Movie On">
+    <meta property="og:description"
+        content="Descubre todo sobre Oppenheimer, la nueva película de Christopher Nolan. Sinopsis, elenco, reseña y más.">
+    <meta property="og:image" content="assets/img/oppenheimer portada.webp">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://127.0.0.1:5500/index.html">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Oppenheimer - Movie On">
+    <meta name="twitter:description"
+        content="Explora la historia de Oppenheimer en esta impactante película de Christopher Nolan.">
+    <meta name="twitter:image" content="assets/img/oppenheimer portada.webp">
+    <title>Movie On</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobile.css" media="(max-width:900px)">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+
+<body>
+    <header>
+        <h1>Movie On</h1>
+        <nav>
+            <ul class="nav__ul">
+                <li><a class="nav__link" href="#">Inicio</a></li>
+                <li><a class="nav__link" href="#resena">Reseña</a></li>
+                <li><a class="nav__link" href="#trailer">Trailer</a></li>
+                <li><a class="nav__link" href="#nominations">Nominaciones</a></li>
+            </ul>
+        </nav>
+        <button onclick="openOptions()" id="btn"><span></span></button>
+    </header>
+    <div id="popup" class="popup">
+        <nav>
+            <ul class="popup__ul">
+                <li><a onclick="closeOptions()" class="popup__link" href="#">Inicio</a></li>
+                <li><a onclick="closeOptions()" class="popup__link" href="#resena">Reseña</a></li>
+                <li><a onclick="closeOptions()" class="popup__link" href="#trailer">Trailer</a></li>
+                <li><a onclick="closeOptions()" class="popup__link" href="#nominations">Nominaciones</a></li>
+            </ul>
+        </nav>
+    </div>
+    <script src="js/popup.js"></script>
+    <main>
+        <section class="movie-hero">
+            <img src="assets/img/oppenheimer portada.webp" alt="Oppenheimer foto pelicula" loading="lazy">
+            <div class="movie-hero__text-container">
+                <div class="movie-hero__text">
+                    <h2>Oppenheimer</h2>
+                    <p><span>Fecha de estreno:</span> 21 de julio de 2023 (EE UU y Reino Unido); estreno en París el 11
+                        de julio de 2023</p>
+                    <p><span>Director:</span> Christopher Nolan</p>
+                    <p><span>Duración:</span> 180 minutos (3 h)</p>
+                    <p><span>País de origen:</span> Estados Unidos (coproducción con Reino Unido)</p>
+                    <p><span>Género:</span> Biografía, drama histórico, thriller</p>
+                    <p><span>Reparto principal:</span> Cillian Murphy, Emily Blunt, Robert Downey Jr., Matt Damon,
+                        Florence Pugh (entre otros)</p>
+                </div>
+                <div class="movie-hero__carousel">
+                    <div class="carousel__image" style="background-image: url('assets/img/Cillian Murphy.webp');"
+                        alt="foto de frente de Cillian Murphy">
+                        <h2>Cillian Murphy</h2>
+                    </div>
+                    <div class="carousel__image" style="background-image: url('assets/img/Emily Blunt.webp');"
+                        alt="foto de frente de Emily Blunt">
+                        <h2>Emily Blunt</h2>
+                    </div>
+                    <div class="carousel__image" style="background-image: url('assets/img/Robert Downey.webp');"
+                        alt="foto de frente de Robert Rowney">
+                        <h2>Robert Downey Jr</h2>
+                    </div>
+                    <div class="carousel__image" style="background-image: url('assets/img/MattDamon.webp');"
+                        alt="foto de frente de Matt Damon">
+                        <h2>Matt Damon</h2>
+                    </div>
+                    <div class="carousel__image" style="background-image: url('assets/img/Florence Pugh.webp');"
+                        alt="foto de frente de Frorence Pugh">
+                        <h2>Florence Pugh</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="review" id="resena">
+            <h2 class="review__title">Reseña</h2>
+            <div class="review__info-container">
+                <div class="review__text">
+                    <h2>Sinopsis</h2>
+                    <p>Drama biográfico de corte histórico basado en American Prometheus, la biografía escrita por Kai
+                        Bird y Martin J. Sherwin en torno a la figura del científico J. Robert Oppenheimer y su rol en
+                        la creación y desarrollo de la bomba atómica. 16 de julio de 1945, en el desierto de Nuevo
+                        México se detona en secreto la primera bomba atómica. En tiempos de guerra, el brillante físico
+                        estadounidense Julius Robert Oppenheimer (Cillian Murphy), al frente del proyecto Manhattan,
+                        lidera los ensayos nucleares para construir la bomba atómica para su país.</p>
+                </div>
+                <div class="review__img">
+                    <img src="assets/img/oppenheimer.webp" alt="oppenheimer con un cigarrillo en la boca"
+                        loading="lazy">
+                </div>
+                <div class="review__text">
+                    <h2>Opinión</h2>
+                    <p>Oppenheimer es una pelicula muy buena tanto cinematograficamente como sonoramente por lo que esto
+                        hace una pelicula bastante buena para disfrutar, por otra parte la historia se desarrolla muy
+                        bien dando así una inmersión en la pelicula que nos mantendra absordos en esta pelicula.</p>
+                </div>
+            </div>
+        </section>
+        <section class="user-review">
+            <h2>Opiniones de usuarios</h2>
+            <div class="user-review__user-info">
+                <span></span>
+                <div class="user-review__text-container">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa facilis omnis, magnam placeat
+                        reiciendis aut quibusdam labore debitis dolorum recusandae quam? Sed ratione aut delectus neque
+                        odio
+                        harum excepturi alias.</p>
+                    <div class="stars">
+                        <span class="stars__icon"></span>
+                        <span class="stars__icon"></span>
+                        <span class="stars__icon"></span>
+                        <span class="stars__icon"></span>
+                        <span class="stars__icon-not"></span>
+                    </div>
+                </div>
+                <div class="user-review__user-info">
+                    <span></span>
+                    <div class="user-review__text-container">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa facilis omnis, magnam placeat
+                            reiciendis aut quibusdam labore debitis dolorum recusandae quam? Sed ratione aut delectus
+                            neque
+                            odio
+                            harum excepturi alias.</p>
+                        <div class="stars">
+                            <span class="stars__icon"></span>
+                            <span class="stars__icon"></span>
+                            <span class="stars__icon"></span>
+                            <span class="stars__icon-not"></span>
+                            <span class="stars__icon-not"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="user-review__user-info">
+                    <span></span>
+                    <div class="user-review__text-container">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa facilis omnis, magnam placeat
+                            reiciendis aut quibusdam labore debitis dolorum recusandae quam? Sed ratione aut delectus
+                            neque
+                            odio
+                            harum excepturi alias.</p>
+                        <div class="stars">
+                            <span class="stars__icon"></span>
+                            <span class="stars__icon"></span>
+                            <span class="stars__icon"></span>
+                            <span class="stars__icon"></span>
+                            <span class="stars__icon"></span>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <section class="trailer" id="trailer">
+            <h2>Trailer</h2>
+            <div class="trailer__container">
+                <div class="trailer__video">
+                    <video src="assets/videos/Trailer oppenheimer.mp4" autoplay muted loop lang="es"></video>
+                </div>
+                <img src="assets/img/oppenheimer-escena1.webp"
+                    alt="oppenheimer blanco y negro sosteniendose el sombrero">
+                <img src="assets/img/oppenheimer-escena2.webp" alt="Robert Downey en blanco y negro">
+                <img src="assets/img/oppenheimer-escena3.webp" alt="oppenheimer sostniendo una pipa">
+                <img src="assets/img/oppenheimer-escena4.webp" alt="oppenheimer obsevando la bomba nuclear">
+            </div>
+        </section>
+        <section class="nominations" id="nominations">
+            <h2>Nominaciones</h2>
+            <div class="nomination__container-body">
+                <div class="nomination__image-award">
+                    <img src="assets/img/oppenheimer premios.webp" alt="oppenheimer premios al oscar por mejor pelicula"
+                        loading="lazy">
+                </div>
+                <div class="nomination__text-container">
+                    <h2>Óscar 2024 – Oppenheimer</h2>
+                    <p><strong>Nominaciones (13):</strong></p>
+                    <ul>
+                        <li>Mejor Película</li>
+                        <li>Mejor Director – Christopher Nolan</li>
+                        <li>Mejor Actor – Cillian Murphy</li>
+                        <li>Mejor Actor de Reparto – Robert Downey Jr.</li>
+                        <li>Mejor Actriz de Reparto – Emily Blunt</li>
+                        <li>Mejor Fotografía</li>
+                        <li>Mejor Montaje</li>
+                        <li>Mejor Banda Sonora Original</li>
+                        <li>Mejor Guion Adaptado</li>
+                        <li>Mejor Diseño de Producción</li>
+                        <li>Mejor Vestuario</li>
+                        <li>Mejor Maquillaje y Peluquería</li>
+                        <li>Mejor Sonido</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer__container">
+            <h3>© 2025 Kevin Perdomo. Todos los derechos reservados.</h3>
+            <p>Este sitio web y su contenido están protegidos por leyes de derechos de autor. Queda prohibida su
+                reproducción total o parcial sin autorización previa.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
